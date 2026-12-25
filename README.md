@@ -8,7 +8,7 @@
 <a href="https://leetcode.com/u/seun-17/"><img src="https://img.shields.io/badge/leetcode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"></a>
 <a href="mailto:seuneipaye@gmail.com"><img src="https://img.shields.io/badge/email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 
-
+</div>
 
 [![LeetCode Stats](https://leetcard.jacoblin.cool/seun-17?theme=dark&ext=heatmap)](https://leetcode.com/seun-17)
 ###  Skills
@@ -20,4 +20,4 @@
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 
-</div>
+
