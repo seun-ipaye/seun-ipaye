@@ -2,9 +2,12 @@
 
 <h3 align="center">Comp Sci Co-op @ UWindsor</h3>
 
-Reach me at **samueli@uwindsor.ca**.
+<div align="center">
+<a href="https://www.seun.ink"><img src="https://img.shields.io/badge/portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
+<a href="https://www.linkedin.com/in/seunipaye/"><img src="https://img.shields.io/badge/linkedin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="https://leetcode.com/u/seun-17/"><img src="https://img.shields.io/badge/leetcode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"></a>
+<a href="mailto:seuneipaye@gmail.com"><img src="https://img.shields.io/badge/email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 
-Check out my <a href="https://www.seun.ink" target="_blank">portfolio</a> and <a href="https://www.linkedin.com/in/seunipaye/" target="_blank">LinkedIn</a>!
 
 
 [![LeetCode Stats](https://leetcard.jacoblin.cool/seun-17?theme=dark&ext=heatmap)](https://leetcode.com/seun-17)
@@ -17,3 +20,4 @@ Check out my <a href="https://www.seun.ink" target="_blank">portfolio</a> and <a
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 
+</div>
